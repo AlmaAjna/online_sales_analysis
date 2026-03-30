@@ -2,10 +2,11 @@ from product import Product
 from product_manager import ProductManager
 
 manager = ProductManager()
-manager.add_product(Product("Laptop", 1200, 5))
-manager.add_product(Product("Mis", 25, 20))
-manager.add_product(Product("Tastatura", 45, 10))
+# Menjamo laptop u telefon i cenu u 500
+p1 = Product("Telefon", 500, 10) 
+manager.add_product(p1)
 
-print("Dostupni proizvodi:")
+print("Samo prikaz proizvoda:")
 manager.display_all_products()
-print(f"Ukupna vrednost inventara: {manager.total_inventory_value()}")
+
+
